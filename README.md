@@ -22,6 +22,9 @@ Tools & Frameworks:
 - VS Code  
 - Git & GitHub  
 - MySQL  
+-BlueJ
+-Netbeans 
+
 
 ---
 
