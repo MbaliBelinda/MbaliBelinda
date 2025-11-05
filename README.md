@@ -22,6 +22,8 @@ Tools & Frameworks:
 - VS Code  
 - Git & GitHub  
 - MySQL  
+-MongoDB
+-Firebase
 -BlueJ
 -Netbeans 
 
