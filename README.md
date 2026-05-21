@@ -1,6 +1,6 @@
  👋 Hi, I'm [MBALI BELINDA NKOSI]
 
-🎓 I'm a 3rd-year Computer Science student passionate about building software and exploring new technologies.  
+🎓 I'm a Computer Science Graduate passionate about building software and exploring new technologies.  
 💻 I love solving problems and turning ideas into working code.
 
 ---
